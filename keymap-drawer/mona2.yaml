@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: mona2}
 layers:
   main_layer0:
-  - Q
+  - {t: Q, h: number_layer3}
   - W
   - E
   - R
@@ -130,7 +130,7 @@ layers:
   - DEL
   - ENTER
   number_layer3:
-  - KP NLCK
+  - {t: KP NLCK, type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -156,7 +156,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - ''
   - KP DOT
   - KP 1
